@@ -14,6 +14,7 @@ app.Event:Register("ADDON_LOADED", function(addOnName, containsBindings)
 	if addOnName ~= appName then return end
 
 	app:GroupLootContainer()
+	app:MoveCastTimer()
 end)
 
 ----------------
@@ -57,4 +58,16 @@ function app:GroupLootContainer()
 	LEM:RegisterCallback("delete", function(name)
 		positions[name] = nil
 	end)
+end
+
+----------------
+-- CAST TIMER --
+----------------
+
+function app:MoveCastTimer()
+	if not PlayerCastingBarFrame or not PlayerCastingBarFrame.CastTimeText or not app.Settings.moveCastTimer then return end
+
+	PlayerCastingBarFrame.CastTimeText:ClearAllPoints()
+	PlayerCastingBarFrame.CastTimeText:SetPoint("RIGHT", PlayerCastingBarFrame, "RIGHT", -5, 1)
+	PlayerCastingBarFrame.CastTimeText:SetScale(0.75)
 end

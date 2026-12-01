@@ -38,6 +38,8 @@ L.CURSOR_GUIDE_COMBAT =                  "Только в бою"
 L.CURSOR_GUIDE_COMBAT_DESC =             "Отображайте курсор только в бою."
 L.SKIP_SEEN_CINEMATICS =                 "Пропуск просмотренных роликов"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Автоматически пропускать внутриигровые ролики, которые вы уже видели."
+L.MOVE_CAST_TIMER =                      "Переместить таймер произнесения"
+L.MOVE_CAST_TIMER_DESC =                 "Переместить таймер полосы произнесения заклинаний, если он включён в режиме редактирования, внутрь полосы."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Отключить постоянное сравнение"

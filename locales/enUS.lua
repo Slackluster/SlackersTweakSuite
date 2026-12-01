@@ -38,6 +38,8 @@ L.CURSOR_GUIDE_COMBAT =                  "Only In Combat"
 L.CURSOR_GUIDE_COMBAT_DESC =             "Only show the cursor guide in combat."
 L.SKIP_SEEN_CINEMATICS =                 "Skip Seen Cinematics"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Automatically skip before-seen cinematics."
+L.MOVE_CAST_TIMER =                      "Move Cast Timer"
+L.MOVE_CAST_TIMER_DESC =                 "Move the castbar's timer, if enabled in Edit Mode, to inside the castbar."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Disable Always Compare"

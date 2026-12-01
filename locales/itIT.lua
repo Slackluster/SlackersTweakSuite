@@ -38,6 +38,8 @@ L.CURSOR_GUIDE_COMBAT =                  "Solo in combattimento"
 L.CURSOR_GUIDE_COMBAT_DESC =             "Mostra la guida cursore solo in combattimento."
 L.SKIP_SEEN_CINEMATICS =                 "Salta filmati già visti"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Salta automaticamente i filmati già visti."
+L.MOVE_CAST_TIMER =                      "Sposta timer di lancio"
+L.MOVE_CAST_TIMER_DESC =                 "Sposta il timer della barra di lancio, se abilitato nella modalità Modifica, all'interno della barra di lancio."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Disattiva confronto permanente"

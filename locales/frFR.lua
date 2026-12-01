@@ -38,6 +38,8 @@ L.CURSOR_GUIDE_COMBAT =                  "Uniquement en combat"
 L.CURSOR_GUIDE_COMBAT_DESC =             "Afficher le guide du curseur uniquement en combat."
 L.SKIP_SEEN_CINEMATICS =                 "Ignorer les cinématiques déjà vues"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Ignorer automatiquement les cinématiques déjà vues."
+L.MOVE_CAST_TIMER =                      "Déplacer le minuteur d'incantation"
+L.MOVE_CAST_TIMER_DESC =                 "Déplace le minuteur de la barre d'incantation, s'il est activé dans le mode Édition, à l'intérieur de la barre d'incantation."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Désactiver la comparaison permanente"

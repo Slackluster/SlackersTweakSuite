@@ -38,6 +38,8 @@ L.CURSOR_GUIDE_COMBAT =                  "仅战斗中"
 L.CURSOR_GUIDE_COMBAT_DESC =             "仅在战斗中显示光标指引。"
 L.SKIP_SEEN_CINEMATICS =                 "跳过已看过的过场动画"
 L.SKIP_SEEN_CINEMATICS_DESC =            "自动跳过已观看的过场动画。"
+L.MOVE_CAST_TIMER =                      "移动施法计时器"
+L.MOVE_CAST_TIMER_DESC =                 "如果在编辑模式中启用了施法条计时器，将其移动到施法条内部。"
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "禁用始终比较"
