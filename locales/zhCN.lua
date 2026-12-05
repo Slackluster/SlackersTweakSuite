@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "跳过已看过的过场动画"
 L.SKIP_SEEN_CINEMATICS_DESC =            "自动跳过已观看的过场动画。"
 L.MOVE_CAST_TIMER =                      "移动施法计时器"
 L.MOVE_CAST_TIMER_DESC =                 "如果在编辑模式中启用了施法条计时器，将其移动到施法条内部。"
+L.HIDE_MICRO_MENU =                      "隐藏微型菜单"
+L.HIDE_MICRO_MENU_DESC =                 "隐藏游戏的微型菜单。"
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "禁用始终比较"

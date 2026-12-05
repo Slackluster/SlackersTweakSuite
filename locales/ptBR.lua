@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "Pular Cenas Já Vistas"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Pular automaticamente cenas já vistas."
 L.MOVE_CAST_TIMER =                      "Mover Temporizador de Lançamento"
 L.MOVE_CAST_TIMER_DESC =                 "Move o temporizador da barra de lançamento, se ativado no Modo de Edição, para dentro da barra de lançamento."
+L.HIDE_MICRO_MENU =                      "Ocultar Micromenu"
+L.HIDE_MICRO_MENU_DESC =                 "Oculta o micromenu do jogo."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Desativar comparação permanente"

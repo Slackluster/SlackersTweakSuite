@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "Bereits gesehene Zwischensequenzen üb
 L.SKIP_SEEN_CINEMATICS_DESC =            "Bereits gesehene Zwischensequenzen automatisch überspringen."
 L.MOVE_CAST_TIMER =                      "Zauberzeit-Timer verschieben"
 L.MOVE_CAST_TIMER_DESC =                 "Verschiebt den Timer der Zauberleiste in die Zauberleiste, sofern er im Bearbeitungsmodus aktiviert ist."
+L.HIDE_MICRO_MENU =                      "Mikromenü ausblenden"
+L.HIDE_MICRO_MENU_DESC =                 "Blendet das Mikromenü des Spiels aus."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Ständigen Gegenstandsvergleich deaktivieren"

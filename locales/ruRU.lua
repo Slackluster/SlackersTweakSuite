@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "Пропуск просмотренн�
 L.SKIP_SEEN_CINEMATICS_DESC =            "Автоматически пропускать внутриигровые ролики, которые вы уже видели."
 L.MOVE_CAST_TIMER =                      "Переместить таймер применения"
 L.MOVE_CAST_TIMER_DESC =                 "Переместить таймер полосы применения заклинаний (если он включен в режиме редактирования) внутрь самой полосы."
+L.HIDE_MICRO_MENU =                      "Скрыть микроменю"
+L.HIDE_MICRO_MENU_DESC =                 "Скрыть игровое микроменю."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Отключить постоянное сравнение"

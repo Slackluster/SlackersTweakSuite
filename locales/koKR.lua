@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "이미 본 영상 건너뛰기"
 L.SKIP_SEEN_CINEMATICS_DESC =            "이미 본 영상은 자동으로 건너뜁니다."
 L.MOVE_CAST_TIMER =                      "시전 타이머 이동"
 L.MOVE_CAST_TIMER_DESC =                 "편집 모드에서 활성화된 경우 시전 바의 타이머를 시전 바 안쪽으로 이동합니다."
+L.HIDE_MICRO_MENU =                      "마이크로 메뉴 숨기기"
+L.HIDE_MICRO_MENU_DESC =                 "게임의 마이크로 메뉴를 숨깁니다."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "항상 장비 비교 비활성화"

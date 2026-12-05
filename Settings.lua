@@ -305,6 +305,7 @@ function app:CreateSettings()
 	checkbox("cursorGuideCombat", L.CURSOR_GUIDE_COMBAT, L.CURSOR_GUIDE_COMBAT_DESC, true, function() app:SetCursorGuideVisibility() end, parentSetting, parentCheckbox)
 	checkbox("skipSeenCinematics", L.SKIP_SEEN_CINEMATICS, L.SKIP_SEEN_CINEMATICS_DESC, false)
 	checkbox("moveCastTimer", L.MOVE_CAST_TIMER, L.MOVE_CAST_TIMER_DESC .. "\n\n|cffFF0000" .. L.REQUIRES_RELOAD, false, function() app:MoveCastTimer() end, nil, nil, true)
+	checkbox("hideMicroMenu", L.HIDE_MICRO_MENU, L.HIDE_MICRO_MENU_DESC, false, function() app:HideMicroMenu() end, nil, nil, true)
 
 	header(L.INVENTORY)
 	checkbox("disableAlwaysCompare", L.DISABLE_ALWAYS_COMPARE, L.DISABLE_ALWAYS_COMPARE_DESC, true, function() app:ToggleAlwaysCompare() end)

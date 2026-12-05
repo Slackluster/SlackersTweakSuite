@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "跳過已看過的過場動畫"
 L.SKIP_SEEN_CINEMATICS_DESC =            "自動跳過已看過的過場動畫。"
 L.MOVE_CAST_TIMER =                      "移動施法計時器"
 L.MOVE_CAST_TIMER_DESC =                 "如果在編輯模式中啟用了施法條計時器，將其移動到施法條內部。"
+L.HIDE_MICRO_MENU =                      "隱藏微型選單"
+L.HIDE_MICRO_MENU_DESC =                 "隱藏遊戲的微型選單。"
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "停用永遠比較裝備"

@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "Salta filmati già visti"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Salta automaticamente i filmati già visti."
 L.MOVE_CAST_TIMER =                      "Sposta timer di lancio"
 L.MOVE_CAST_TIMER_DESC =                 "Sposta il timer della barra di lancio, se abilitato nella modalità Modifica, all'interno della barra di lancio."
+L.HIDE_MICRO_MENU =                      "Nascondi il micromenu"
+L.HIDE_MICRO_MENU_DESC =                 "Nasconde il micromenu del gioco."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Disattiva confronto permanente"

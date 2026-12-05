@@ -15,6 +15,7 @@ app.Event:Register("ADDON_LOADED", function(addOnName, containsBindings)
 
 	app:GroupLootContainer()
 	app:MoveCastTimer()
+	app:HideMicroMenu()
 end)
 
 ----------------
@@ -71,3 +72,21 @@ function app:MoveCastTimer()
 	PlayerCastingBarFrame.CastTimeText:SetPoint("RIGHT", PlayerCastingBarFrame, "RIGHT", -5, 1)
 	PlayerCastingBarFrame.CastTimeText:SetScale(0.75)
 end
+
+----------------
+-- MICRO MENU --
+----------------
+
+function app:HideMicroMenu()
+	if not MicroMenu then return end
+
+	if app.Settings.hideMicroMenu then
+		MicroMenu:Hide()
+	else
+		MicroMenu:Show()
+	end
+end
+
+app.Event:Register("PLAYER_ENTERING_WORLD", function(isInitialLogin, isReloadingUi)
+	app:HideMicroMenu()
+end)

@@ -40,6 +40,8 @@ L.SKIP_SEEN_CINEMATICS =                 "Ignorer les cinématiques déjà vues"
 L.SKIP_SEEN_CINEMATICS_DESC =            "Ignorer automatiquement les cinématiques déjà vues."
 L.MOVE_CAST_TIMER =                      "Déplacer le minuteur d'incantation"
 L.MOVE_CAST_TIMER_DESC =                 "Déplace le minuteur de la barre d'incantation, s'il est activé dans le mode Édition, à l'intérieur de la barre d'incantation."
+L.HIDE_MICRO_MENU =                      "Masquer le micro-menu"
+L.HIDE_MICRO_MENU_DESC =                 "Masque le micro-menu du jeu."
 
 L.INVENTORY =                            INVENTORY_TOOLTIP -- "Inventory"
 L.DISABLE_ALWAYS_COMPARE =               "Désactiver la comparaison permanente"
