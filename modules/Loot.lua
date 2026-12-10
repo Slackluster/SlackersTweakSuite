@@ -33,7 +33,7 @@ app.Event:Register("PLAYER_INTERACTION_MANAGER_FRAME_SHOW", function(type)
 			if IsShiftKeyDown() then
 				ItemInteractionFrame.ButtonFrame.ActionButton:SetText(app.IconReady .. " " .. L.GET_IT_NOW)
 			end
-			if not TransmogLootHelper_Settings.instantCatalystTooltip and app.Settings.instantCatalystTooltip then
+			if not (TransmogLootHelper_Settings and TransmogLootHelper_Settings.instantCatalystTooltip) and app.Settings.instantCatalystTooltip then
 				GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
 				GameTooltip:SetText(L.HOLD_SHIFT_TOOLTIP)
 				GameTooltip:Show()
@@ -77,7 +77,7 @@ app.Event:Register("WEEKLY_REWARDS_UPDATE", function()
 			if IsShiftKeyDown() then
 				WeeklyRewardsFrame.SelectRewardButton:SetText(app.IconReady .. " " .. L.GET_IT_NOW)
 			end
-			if not TransmogLootHelper_Settings.instantVaultTooltip and app.Settings.instantVaultTooltip then
+			if not (TransmogLootHelper_Settings and TransmogLootHelper_Settings.instantVaultTooltip) and app.Settings.instantVaultTooltip then
 				GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
 				GameTooltip:SetText(L.HOLD_SHIFT_TOOLTIP)
 				GameTooltip:Show()

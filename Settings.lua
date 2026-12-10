@@ -17,6 +17,22 @@ app.Event:Register("ADDON_LOADED", function(addOnName, containsBindings)
 	app:CreateSettings()
 end)
 
+------------
+-- SHARED --
+------------
+
+local sharedSettings = {}
+
+app.Event:Register("PLAYER_LOGIN", function()
+	if not app.Retail or not TransmogLootHelper_Settings then return end
+
+	for _, variable in ipairs(sharedSettings) do
+		if TransmogLootHelper_Settings[variable] ~= nil then
+			app.Settings[variable] = TransmogLootHelper_Settings[variable]
+		end
+	end
+end)
+
 --------------
 -- SETTINGS --
 --------------
@@ -279,6 +295,15 @@ function app:CreateSettings()
 		if isExpanded ~= nil then text:AddShownPredicate(isExpanded) end
 	end
 
+	local function sync(variable)
+		table.insert(sharedSettings, variable)
+		return function()
+			if TransmogLootHelper_Settings then
+				TransmogLootHelper_Settings[variable] = app.Settings[variable]
+			end
+		end
+	end
+
 	-- Settings
 	category, layout = Settings.RegisterVerticalLayoutCategory(app.Name)
 	Settings.RegisterAddOnCategory(category)
@@ -314,16 +339,16 @@ function app:CreateSettings()
 
 	header(L.LOOT)
 	if app.Retail then
-	local parentSetting, parentCheckbox = checkbox("instantCatalyst", L.INSTANT_CATALYST, L.INSTANT_CATALYST_DESC, true)
-	checkbox("instantCatalystTooltip", L.SHOW_TOOLTIP, L.SHOW_TOOLTIP_SETTING_DESC, true, nil, parentSetting, parentCheckbox)
-	local parentSetting, parentCheckbox = checkbox("instantVault", L.INSTANT_VAULT, L.INSTANT_VAULT_DESC, true)
-	checkbox("instantVaultTooltip", L.SHOW_TOOLTIP, L.SHOW_TOOLTIP_SETTING_DESC, true, nil, parentSetting, parentCheckbox)
-	checkbox("hideGroupRolls", L.HIDE_LOOT_ROLL_WINDOW, string.format(L.HIDE_LOOT_ROLL_WINDOW_DESC, "|cff00CCFF/loot|r"), false)
+	local parentSetting, parentCheckbox = checkbox("instantCatalyst", L.INSTANT_CATALYST, L.INSTANT_CATALYST_DESC, true, sync("instantCatalyst"))
+	checkbox("instantCatalystTooltip", L.SHOW_TOOLTIP, L.SHOW_TOOLTIP_SETTING_DESC, true, sync("instantCatalystTooltip"), parentSetting, parentCheckbox)
+	local parentSetting, parentCheckbox = checkbox("instantVault", L.INSTANT_VAULT, L.INSTANT_VAULT_DESC, true, sync("instantVault"))
+	checkbox("instantVaultTooltip", L.SHOW_TOOLTIP, L.SHOW_TOOLTIP_SETTING_DESC, true, sync("instantVaultTooltip"), parentSetting, parentCheckbox)
+	checkbox("hideGroupRolls", L.HIDE_LOOT_ROLL_WINDOW, string.format(L.HIDE_LOOT_ROLL_WINDOW_DESC, "|cff00CCFF/loot|r"), false, sync("hideGroupRolls"))
 	end
 	checkbox("editModeLootRolls", L.LEM_LOOT_ROLLS, L.LEM_LOOT_ROLLS_DESC .. "\n\n|cffFF0000" .. L.REQUIRES_RELOAD, false, nil, nil, nil, true)
 	checkbox("extendedMerchant", L.EXTENDED_MERCHANT_FRAME, L.EXTENDED_MERCHANT_FRAME_DESC .. "\n\n|cffFF0000" .. L.REQUIRES_RELOAD, false, nil, nil, nil, true)
 	if app.Retail then
-	checkbox("vendorAll", L.DISABLE_MERCHANT_FILTER, L.DISABLE_MERCHANT_FILTER_DESC, true)
+	checkbox("vendorAll", L.DISABLE_MERCHANT_FILTER, L.DISABLE_MERCHANT_FILTER_DESC, true, sync("vendorAll"))
 	end
 	checkbox("disableMerchantCompare", L.DISABLE_MERCHANT_COMPARE, L.DISABLE_MERCHANT_COMPARE_DESC1 .. "\n" .. L.DISABLE_MERCHANT_COMPARE_DESC2 .. "\n\n|cffFF0000" .. L.REQUIRES_RELOAD, true)
 
