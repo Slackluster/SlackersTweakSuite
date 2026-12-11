@@ -5,6 +5,8 @@ A World of Warcraft addon. Download locations: [CurseForge](https://www.cursefor
 
 **Slacker's Tweak Suite (STS)** is a collection of QoL tweaks.
 
+![](https://media.forgecdn.net/attachments/2094/477/sts-01-gif.gif)
+
 **Features**
 
 Features marked with [F] are available on Forever; features marked with [R] are available on Retail.
@@ -36,8 +38,6 @@ Features marked with [F] are available on Forever; features marked with [R] are 
 - Addons
   - [R] Disable HandyNotes Alt+RMB: Disable HandyNotes' keybind on the map, re-enabling it for TomTom waypoints instead.
   - [R] AH Price Tooltip: Show the most recent pricing information from either Auctionator, Oribos Exchange, or TradeSkillMaster.
-
-![](https://media.forgecdn.net/attachments/2094/477/sts-01-gif.gif)
 
 ## If you are experiencing issues
 - Check if the issue occurs with only this addon enabled, or if the issue is a feature you can disable from the addon's settings menu.
